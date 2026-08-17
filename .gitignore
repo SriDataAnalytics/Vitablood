@@ -1,0 +1,38 @@
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Gradle
+.gradle/
+
+# Local SDK configuration
+local.properties
+
+# Build outputs
+build/
+out/
+*/build/
+*/out/
+
+# APK / AAB build artifacts
+*.apk
+*.aab
+
+# Compiled artifacts
+*.class
+*.dex
+*.jar
+
+# Generated native build files
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing credentials
+*.jks
+*.keystore
